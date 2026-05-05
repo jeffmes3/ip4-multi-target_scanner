@@ -1,0 +1,10 @@
+IPv4 Scan Results
+Generated: Tue May 5 12:30:00 BST 2026
+Output TXT: reports/ip_scan_results_20260505_123000.txt
+Output CSV: reports/ip_scan_results_20260505_123000.csv
+Total unique results: 3
+========================================
+
+/home/kali/project/app.log:91:127.0.0.1 [Loopback] (Folder)
+/home/kali/project/config.env:4:192.168.1.20 [Private] (Folder)
+/home/kali/project/readme.txt:7:8.8.8.8 [Public/External] (Folder)

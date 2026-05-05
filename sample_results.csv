@@ -1,0 +1,4 @@
+"file_path","line_number","ip_address","ip_type","target_type"
+"/home/kali/project/app.log","91","127.0.0.1","Loopback","Folder"
+"/home/kali/project/config.env","4","192.168.1.20","Private","Folder"
+"/home/kali/project/readme.txt","7","8.8.8.8","Public/External","Folder"
